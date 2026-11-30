@@ -44,8 +44,9 @@ Requires:       alsa-lib
 Requires:       pulseaudio-libs
 Requires:       vulkan-loader
 
-# Conflict with the standard (non-.NET) Godot if packaged elsewhere
-Conflicts:      godot
+# Conflict with the standard (non-.NET) Godot if packaged elsewhere 
+# Probably doesnt?
+# Conflicts:      godot
 
 ExclusiveArch:  x86_64
 
