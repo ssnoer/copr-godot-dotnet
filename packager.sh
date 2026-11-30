@@ -16,9 +16,9 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SPEC_NAME="godot-dotnet.spec"
 SPEC_PATH="$SCRIPT_DIR/$SPEC_NAME"
 METAINFO_PATH="$SCRIPT_DIR/godot-dotnet.metainfo.xml"
-COPR_PROJECT="${COPR_PROJECT:-sqlazer/godot-dotnet}"
+COPR_PROJECT="${COPR_PROJECT:-ssnoer/godot-dotnet}"
 BUILD_ONLY=false
-MAINTAINER="${MAINTAINER:-Sarah Dellysse <me@sqlazer.com>}"
+MAINTAINER="${MAINTAINER:-Sebastian August Snoer <ssnoer@proton.me>}"
 
 # Files we place into ~/rpmbuild — tracked for cleanup
 CREATED_FILES=()

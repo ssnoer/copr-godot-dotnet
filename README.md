@@ -9,7 +9,7 @@ Fedora's official repos ship the standard Godot build (GDScript only). This COPR
 ### Enable the repo and install
 
 ```bash
-sudo dnf copr enable sqlazer/godot-dotnet
+sudo dnf copr enable ssnoer/godot-dotnet
 sudo dnf install godot-dotnet
 ```
 
@@ -30,7 +30,7 @@ godot-dotnet          # from terminal
 
 ```bash
 sudo dnf remove godot-dotnet
-sudo dnf copr disable sqlazer/godot-dotnet
+sudo dnf copr disable ssnoer/godot-dotnet
 ```
 
 ---
@@ -53,9 +53,7 @@ sudo dnf copr disable sqlazer/godot-dotnet
    - Check **"Follow Fedora branching"** to auto-add new Fedora releases
 
 2. **Configure copr-cli** (one-time):
-   ```bash
-   copr-cli setup   # will prompt for your API token from COPR's web UI
-   ```
+   - Check the man page for `copr-cli` (1) under AUTHENTICATION.
 
 ### Building and submitting
 
@@ -93,7 +91,7 @@ MAINTAINER="Jane Doe <jane@example.com>" ./packager.sh bump 4.7.0 stable 2026-06
 
 ### Important notes
 
-- **dotnet-sdk version**: Godot 4.6.x requires .NET 9.0. If a future Godot release requires .NET 10, update the `Requires: dotnet-sdk-9.0` line in the spec.
+- **dotnet-sdk version**: Godot 4.7.x requires .NET 9.0. If a future Godot release requires .NET 10, update the `Requires: dotnet-sdk-9.0` line in the spec.
 - **Architecture**: This package is x86_64 only. For aarch64, duplicate the spec with the arm64 zip variant and adjust the `%global` macros.
 - **Why /opt?**: The Godot binary must be co-located with its `GodotSharp/` directory. Using `/opt/godot-dotnet/` keeps this self-contained and avoids FHS conflicts with bundled .NET assemblies.
 
@@ -111,3 +109,4 @@ MAINTAINER="Jane Doe <jane@example.com>" ./packager.sh bump 4.7.0 stable 2026-06
 
 The packaging files in this repository are MIT-licensed.
 Godot Engine itself is MIT-licensed — see https://godotengine.org/license.
+Thanks to the origanal project by [sdellysse](https://github.com/sdellysse)
