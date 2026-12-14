@@ -1,4 +1,4 @@
-%global godot_version 4.7.2
+%global godot_version 4.8
 %global godot_status stable
 %global godot_zip_name Godot_v%{godot_version}-%{godot_status}_mono_linux_x86_64
 %global godot_bin_name Godot_v%{godot_version}-%{godot_status}_mono_linux.x86_64
@@ -101,6 +101,8 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/godot-dotnet.m
 %{_metainfodir}/godot-dotnet.metainfo.xml
 
 %changelog
+* Thu Dec 14 2026 Sebastian August Snoer <ssnoer@proton.me> - 4.8-1
+- Update to Godot Engine .NET build 4.8-stable
 * Mon Nov 30 2026 Sebastian August Snoer <ssnoer@proton.me> - 4.7.2-1
 - Update to Godot Engine .NET build 4.7.2-stable
 * Fri Feb 27 2026 Sarah Dellysse <me@sqlazer.com> - 4.6.1-1
